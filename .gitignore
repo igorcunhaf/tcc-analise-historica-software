@@ -1,0 +1,9 @@
+# Dados locais
+tb_vw_licitacao_item_*.csv
+vw_tb_vw_licitacao_*.csv
+# Ambiente local
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+.env
