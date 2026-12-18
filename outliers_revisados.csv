@@ -1,0 +1,16 @@
+id_compra_item;decisao;justificativa
+8060300702467200800001;manter;Valor confirmado em relatório de auditoria
+2544200600116201100002;manter;Valor compatível com a contratação do sistema ALERT
+1700100600058201100004;manter;Valor compatível com o porte da contratação
+2544200600116201100001;manter;Valor corroborado pela Agência Brasil
+1700100600215201200005;manter;Valor compatível com o contrato global
+8060300702344201200003;manter;Valor compatível com a contratação da IBM
+8060300701692201300002;manter;Valor compatível com a contratação da IBM
+2501100500019201300001;manter;Quantidade prevista no edital compatível com contratação de grande porte
+1550070500007201500005;excluir_item;Forte indício de multiplicação duplicada pela quantidade
+1540400706410201600001;manter;Manutenção provisória pendente de revisão de escopo
+8060300701147201600002;manter;Valor compatível com a contratação da IBM
+2380140500442201600001;manter;Contrato localizado sem evidência suficiente de erro no valor
+1700100600051201800001;manter;Valor compatível com o contrato global
+2003310500022202000002;excluir_item;Valor incompatível com o estimado no edital
+9250990510001202300001;manter;Valor confirmado no edital
